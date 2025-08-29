@@ -1,0 +1,98 @@
+.navbar {
+    background-color: rgb(4, 4, 82);
+    display: flex;
+    align-items: center;
+    padding: 0.7rem;
+    justify-content: space-evenly;
+}
+
+.logo-section img {
+    height: 4rem;
+}
+
+.logo-section {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 0.7rem;
+}
+
+.title {
+    color: white;
+    font-style: italic;
+}
+
+.link-section {
+    display: flex;
+    gap: 1.2rem;
+}
+
+.link-section a {
+    text-decoration: none;
+    color: rgb(181, 181, 181);
+}
+
+.link-section a:hover {
+    color: white;
+}
+
+.search-section input {
+    padding: 0.76rem;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+    background-color: rgb(255, 255,255, 0.2);
+    color: white;
+    transition: border-color 2s ease, border 0.1s ease-in-out;
+}
+
+input::placeholder {
+    color: white;
+    font-size: 0.87rem;
+}
+
+input:focus {
+    border-color: rgb(164, 164, 164);
+    border: 3px solid rgb(212, 212, 212);
+    outline: none;
+}
+
+.buttons {
+    display: flex;
+    gap: 0.7rem;
+}
+
+.sign-in, .sign-up {
+    padding: 0.75rem;
+    border-radius: 5px;
+    outline: none;
+    border: none;
+}
+
+.sign-in {
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.699);
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: color 1s ease, transform 1s ease;
+}
+
+.sign-up {
+    background-color: rgb(7, 7, 200);
+    color: white;
+    font-size: 0.88rem;
+    font-weight: 500;
+    transition: background-color 1s ease, transform 1s ease;
+}
+
+.sign-in:hover {
+    color: white;
+    transform: scale(1.1);
+    background-color: rgba(164, 164, 164, 0.17);
+}
+
+.sign-up:hover {
+    background-color: rgba(7, 7, 200, 0.6);
+    transform: scale(1.08);
+}
